@@ -13,6 +13,7 @@
 #include "version.h"
 
 #include <algorithm>
+#include <mutex>
 #include <format>
 #include <iterator>
 #include <set>
@@ -285,47 +286,72 @@ std::set<RandomizerCheck> ExcludedLocations(const SeedSettings& settings, const 
     return places;
 }
 
-GeneratedSeed Generate(const std::string& text, const SeedSettings& settings) {
-    // SoH's start-up runs once per process. The tables are built in, so a table that fails to load fails every call.
-    [[maybe_unused]] static const bool started = (InitializeRandomizer(), true);
-    static const std::vector<RemakeChest> table = LoadRemakeChests();
-    static const std::vector<RemakeChest> looseItemTable = LoadRemakeLooseItems();
-    static const std::vector<RemakeShopSlot> shopTable = LoadRemakeShops();
-    static const std::map<RandomizerGet, KeptGoods> keptGoods = LoadKeptGoods();
-    static const std::vector<GroupedGift> giftTable = LoadRemakeGifts(table);
-    static const std::vector<RemakeGift> everyGift = [] {
-        std::vector<RemakeGift> gifts;
-        std::ranges::transform(giftTable, std::back_inserter(gifts), &GroupedGift::gift);
-        return gifts;
+namespace {
+// The built-in tables. SoH's start-up runs once per process, before the first table loads. The tables are built in, so
+// a table that fails to load fails every call.
+struct Tables {
+    std::vector<RemakeChest> chests;
+    std::vector<RemakeChest> looseItems;
+    std::vector<RemakeShopSlot> shops;
+    std::map<RandomizerGet, KeptGoods> keptGoods;
+    std::vector<GroupedGift> gifts;
+    std::vector<RemakeGift> everyGift;
+    std::vector<RemakeGift> rewards;
+    std::vector<RemakeSkulltula> skulltulas;
+    std::vector<RemakeSongPlace> songs;
+};
+} // namespace
+
+static const Tables& LoadedTables() {
+    static const Tables tables = [] {
+        InitializeRandomizer();
+        Tables t;
+        t.chests = LoadRemakeChests();
+        t.looseItems = LoadRemakeLooseItems();
+        t.shops = LoadRemakeShops();
+        t.keptGoods = LoadKeptGoods();
+        t.gifts = LoadRemakeGifts(t.chests);
+        std::ranges::transform(t.gifts, std::back_inserter(t.everyGift), &GroupedGift::gift);
+        t.rewards = LoadRemakeRewards(t.chests);
+        // The fill puts no stone or medallion in a shop slot.
+        CheckShopGoods(Joined(t.chests, t.looseItems), t.everyGift);
+        t.skulltulas = LoadRemakeSkulltulas();
+        t.songs = LoadRemakeSongs();
+        return t;
     }();
-    static const std::vector<RemakeGift> rewardTable = LoadRemakeRewards(table);
-    // The fill puts no stone or medallion in a shop slot.
-    [[maybe_unused]] static const bool shopGoodsChecked =
-        (CheckShopGoods(Joined(table, looseItemTable), everyGift), true);
-    static const std::vector<RemakeSkulltula> skulltulaTable = LoadRemakeSkulltulas();
-    static const std::vector<RemakeSongPlace> songTable = LoadRemakeSongs();
-    static const RemakeHintTables hintTables = LoadRemakeHintTables(Joined(table, looseItemTable),
-                                                                    SplitShops(shopTable, keptGoods,
-                                                                               ShopCount::SevenPerShop).shuffled,
-                                                                    Joined(everyGift, rewardTable), skulltulaTable,
-                                                                    songTable);
+    return tables;
+}
 
-    const std::string seed = UpperCase(text);
+void StartRandomizer() {
+    LoadedTables();
+}
 
-    std::vector<RemakeChest> chests = table;
+std::mutex& RandomizerInUse() {
+    static std::mutex inUse;
+    return inUse;
+}
+
+SeedPlaces SetUpSeed(const std::string& text, const SeedSettings& settings) {
+    const Tables& tables = LoadedTables();
+    SeedPlaces seed;
+    seed.seed = UpperCase(text);
+
+    std::vector<RemakeChest>& chests = seed.chests;
+    chests = tables.chests;
     for (RemakeChest& chest : chests) {
         chest.shuffled = chest.shuffled && !KeptInPlace(chest, settings);
     }
     chests = NamedForTheirDungeon(Pooled(std::move(chests), settings), settings);
     // The places that hand over a stone or a medallion give through an event flow's call, which the patcher writes as
     // it writes a gift's.
-    std::vector<RemakeGift> gifts = GiftsIn(giftTable, settings.gifts);
+    std::vector<RemakeGift>& gifts = seed.gifts;
+    gifts = GiftsIn(tables.gifts, settings.gifts);
     // Free carpenters leave no rescue.
     if (settings.gerudoFortress == GerudoFortress::Free) {
         std::erase_if(gifts, [](const RemakeGift& gift) { return gift.location == RC_TH_FREED_CARPENTERS; });
     }
     if (settings.rewards != Rewards::Vanilla) {
-        std::ranges::copy_if(rewardTable, std::back_inserter(gifts),
+        std::ranges::copy_if(tables.rewards, std::back_inserter(gifts),
                              [&](const RemakeGift& reward) { return !KeptInPlace(reward, settings); });
     }
     // SoH's pool with adult trade off holds the Claim Check and no Pocket Egg, and SoH's own list gives adult Anju's
@@ -335,18 +361,22 @@ GeneratedSeed Generate(const std::string& text, const SeedSettings& settings) {
         anju->item = "Item_ClaimCheck";
         anju->sohItem = RG_CLAIM_CHECK;
     }
-    std::vector<RemakeSongPlace> songs = settings.songs != Songs::Vanilla ? songTable : std::vector<RemakeSongPlace>{};
-    std::vector<RemakeSkulltula> skulltulas;
-    std::ranges::copy_if(skulltulaTable, std::back_inserter(skulltulas),
+    std::vector<RemakeSongPlace>& songs = seed.songs;
+    if (settings.songs != Songs::Vanilla) {
+        songs = tables.songs;
+    }
+    std::vector<RemakeSkulltula>& skulltulas = seed.skulltulas;
+    std::ranges::copy_if(tables.skulltulas, std::back_inserter(skulltulas),
                          [&](const RemakeSkulltula& skulltula) { return Shuffled(skulltula, settings); });
-    std::vector<RemakeChest> looseItems;
+    std::vector<RemakeChest>& looseItems = seed.looseItems;
     if (settings.looseItems == LooseItems::Shuffled) {
-        std::ranges::copy_if(looseItemTable, std::back_inserter(looseItems),
+        std::ranges::copy_if(tables.looseItems, std::back_inserter(looseItems),
                              [&](const RemakeChest& looseItem) { return !KeptInPlace(looseItem, settings); });
     }
     // The plan leaves the game's pickup at a spot that holds its own item, so it takes each spot with its own item,
     // and the fill takes it with what it adds to the pool.
-    std::vector<RemakeChest> pooledLooseItems = NamedForTheirDungeon(Pooled(looseItems, settings), settings);
+    std::vector<RemakeChest>& pooledLooseItems = seed.pooledLooseItems;
+    pooledLooseItems = NamedForTheirDungeon(Pooled(looseItems, settings), settings);
     // SoH's pool puts junk in place of a started item.
     std::vector<std::string_view> leftOut = StartedCopies(settings);
     std::ranges::copy(StartedCounts(settings), std::back_inserter(leftOut));
@@ -366,17 +396,41 @@ GeneratedSeed Generate(const std::string& text, const SeedSettings& settings) {
             GiveFiller(*skulltula);
         }
     }
-    const std::vector<RemakeChest> locations = Joined(chests, pooledLooseItems);
 
     SetOptions(settings);
     // The seed alone starts the random numbers. Settings that resolve at random draw first, so placements depend on
     // the seed and on what generation does, not on how the options are listed.
-    Random_Init(SohUtils::Hash(seed));
-    const RemakeShops shops = settings.shops ? SplitShops(shopTable, keptGoods, settings.shops->count) : RemakeShops{};
+    Random_Init(SohUtils::Hash(seed.seed));
+    if (settings.shops) {
+        seed.shops = SplitShops(tables.shops, tables.keptGoods, settings.shops->count);
+    }
+    seed.excluded = ExcludedLocations(settings, tables.chests, tables.gifts);
+    Rando::Context::GetInstance()->ClearItemLocations();
+    return seed;
+}
+
+GeneratedSeed Generate(const std::string& text, const SeedSettings& settings) {
+    const std::scoped_lock inUse(RandomizerInUse());
+    const Tables& tables = LoadedTables();
+    static const RemakeHintTables hintTables =
+        LoadRemakeHintTables(Joined(tables.chests, tables.looseItems),
+                             SplitShops(tables.shops, tables.keptGoods, ShopCount::SevenPerShop).shuffled,
+                             Joined(tables.everyGift, tables.rewards), tables.skulltulas, tables.songs);
+
+    const SeedPlaces placed = SetUpSeed(text, settings);
+    const std::string& seed = placed.seed;
+    const std::vector<RemakeChest>& chests = placed.chests;
+    const std::vector<RemakeGift>& gifts = placed.gifts;
+    const std::vector<RemakeSongPlace>& songs = placed.songs;
+    const std::vector<RemakeSkulltula>& skulltulas = placed.skulltulas;
+    const std::vector<RemakeChest>& looseItems = placed.looseItems;
+    const RemakeShops& shops = placed.shops;
+    const std::vector<RemakeChest> locations = Joined(chests, placed.pooledLooseItems);
+    const std::vector<RemakeGift>& rewardTable = tables.rewards;
+
     auto ctx = Rando::Context::GetInstance();
-    ctx->ClearItemLocations();
-    if (Playthrough::Playthrough_Init(ExcludedLocations(settings, table, giftTable), enabledTricks, chests,
-                                      pooledLooseItems, shops, gifts, skulltulas, songs) <= 0) {
+    if (Playthrough::Playthrough_Init(placed.excluded, enabledTricks, chests, placed.pooledLooseItems, shops, gifts,
+                                      skulltulas, songs) <= 0) {
         throw std::runtime_error("generation failed");
     }
     const std::map<RandomizerCheck, std::string> items =
