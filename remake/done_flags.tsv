@@ -1,0 +1,534 @@
+location	value	type	when
+KF Kokiri Sword Chest	IsTreasureBoxOpen.16757992849254467386	Bool	
+KF Mido Top Left Chest	IsTreasureBoxOpen.12786193094758345086	Bool	
+KF Mido Top Right Chest	IsTreasureBoxOpen.9725242744547055868	Bool	
+KF Mido Bottom Left Chest	IsTreasureBoxOpen.10831981390482426294	Bool	
+KF Mido Bottom Right Chest	IsTreasureBoxOpen.4555665598794293658	Bool	
+KF Storms Grotto Chest	IsTreasureBoxOpen.14818888396401495482	Bool	
+LW Bridge Chest	IsTreasureBoxOpen.17479747339356189279	Bool	
+LW Bridge Chest	IsTreasureBoxOpen.4349272251343787229	Bool	
+SFM Wolfos Grotto Chest	IsTreasureBoxOpen.7995233962349162969	Bool	
+SFM Song of Time Grotto Chest	IsTreasureBoxOpen.1764383515296652106	Bool	
+HF Southwest Poe Chest	IsTreasureBoxOpen.17023457248274633121	Bool	
+HF South Poe Chest	IsTreasureBoxOpen.1163740567397714729	Bool	
+HF North Poe Chest	IsTreasureBoxOpen.9891111455604007674	Bool	
+HF Tower Chest	IsTreasureBoxOpen.17445672702269453589	Bool	
+HF Redead Grotto Chest	IsTreasureBoxOpen.5755485285664292988	Bool	
+HF Fairy Thought Chest	IsTreasureBoxOpen.2967378296224661060	Bool	
+LH Grotto Chest	IsTreasureBoxOpen.6900843020594897860	Bool	
+GV Chest	IsTreasureBoxOpen.13612880783193811229	Bool	
+GV Storms Grotto Chest	IsTreasureBoxOpen.18413589940135955604	Bool	
+GV Storms Grotto Chest	IsTreasureBoxOpen.6205043616869463865	Bool	
+GV Storms Grotto Visible Chest	IsTreasureBoxOpen.17750686910716887133	Bool	
+GV Octorok Grotto Chest	IsTreasureBoxOpen.6463521162691873710	Bool	
+GV Crate Freestanding PoH	IsTreasureBoxOpen.15856256242099990922	Bool	
+GF Chest	IsTreasureBoxOpen.12343753510713797715	Bool	
+GF Grotto Chest	IsTreasureBoxOpen.16619432200060282313	Bool	
+Wasteland Chest	IsTreasureBoxOpen.8825521833684392638	Bool	
+Colossus Grotto Chest	IsTreasureBoxOpen.1186167733408299582	Bool	
+Market Treasure Chest Game Reward	IsTreasureBoxOpen.16881481538337649070	Bool	
+	IsTreasureBoxOpen.6781536951709667179	Bool	
+Market Chest Game First Room Item	IsTreasureBoxOpen.7390716194495618474	Bool	
+Market Chest Game Second Room Item	IsTreasureBoxOpen.12114077686306649660	Bool	
+Market Chest Game Third Room Item	IsTreasureBoxOpen.9591654059707200528	Bool	
+Market Chest Game Fourth Room Item	IsTreasureBoxOpen.13633455645485504369	Bool	
+Market Chest Game Fifth Room Item	IsTreasureBoxOpen.15659683110284072977	Bool	
+Market Chest Game First Room Key	IsTreasureBoxOpen.1775586642693927992	Bool	
+Market Chest Game Second Room Key	IsTreasureBoxOpen.5350594583391365806	Bool	
+Market Chest Game Third Room Key	IsTreasureBoxOpen.12763522142548402103	Bool	
+Market Chest Game Fourth Room Key	IsTreasureBoxOpen.6478285350658826847	Bool	
+Market Chest Game Fifth Room Key	IsTreasureBoxOpen.18239509117326156183	Bool	
+Kak Open Grotto Chest	IsTreasureBoxOpen.12902291359202819102	Bool	
+Kak Lookout Chest	IsTreasureBoxOpen.13080955777249750889	Bool	
+Kak Lookout Chest	IsTreasureBoxOpen.11929552275106311978	Bool	
+Graveyard Shield Grave Chest	IsTreasureBoxOpen.16912540161937823130	Bool	
+Graveyard Heart Piece Grave Chest	IsTreasureBoxOpen.9622128545943056087	Bool	
+Graveyard Hookshot Chest	IsTreasureBoxOpen.16041366920820397198	Bool	
+Graveyard Dampe Race Freestanding PoH	IsTreasureBoxOpen.5534919361313859554	Bool	
+	IsTreasureBoxOpen.4322670163630771947	Bool	
+	IsTreasureBoxOpen.234006393181394602	Bool	
+DMT Chest	IsTreasureBoxOpen.9809508929088891725	Bool	
+GC Maze Left Chest	IsTreasureBoxOpen.4402942101476009858	Bool	
+GC Maze Right Chest	IsTreasureBoxOpen.3870071239709713434	Bool	
+GC Maze Center Chest	IsTreasureBoxOpen.14647422914070455120	Bool	
+GC Maze Center Side Chest	IsTreasureBoxOpen.1176975953041865014	Bool	
+GC Grotto Chest	IsTreasureBoxOpen.10944569637726152230	Bool	
+GC Grotto Chest	IsTreasureBoxOpen.9159710900681116662	Bool	
+DMC Upper Grotto Chest	IsTreasureBoxOpen.1158729434763801603	Bool	
+DMC Hammer Grotto Chest	IsTreasureBoxOpen.9128916506605227251	Bool	
+ZR Open Grotto Chest	IsTreasureBoxOpen.8838426083116998768	Bool	
+ZD Chest	IsTreasureBoxOpen.3130048366421939233	Bool	
+ZF Scarecrow Chest	IsTreasureBoxOpen.15055117029957340138	Bool	
+Deku Tree Map Chest	IsTreasureBoxOpen.8579518566955184384	Bool	
+Deku Tree Compass Chest	IsTreasureBoxOpen.9284193025315608699	Bool	
+Deku Tree Compass Room Side Chest	IsTreasureBoxOpen.11368028582977069031	Bool	
+Deku Tree Basement Chest	IsTreasureBoxOpen.12889104996486369065	Bool	
+Deku Tree Slingshot Chest	IsTreasureBoxOpen.821372075822700622	Bool	
+Deku Tree Slingshot Room Side Chest	IsTreasureBoxOpen.13027331340815880287	Bool	
+Dodongos Cavern Map Chest	IsTreasureBoxOpen.8291119063305855945	Bool	
+Dodongos Cavern Lobby Alcove Chest	IsTreasureBoxOpen.8607798771661947511	Bool	
+Dodongos Cavern Stairs Niche Chest	IsTreasureBoxOpen.12253889300578348965	Bool	
+Dodongos Cavern Lower Lizalfos Chest	IsTreasureBoxOpen.7764016096998075927	Bool	
+Dodongos Cavern Upper Lizalfos Chest	IsTreasureBoxOpen.850464708089653824	Bool	
+Dodongos Cavern Compass Chest	IsTreasureBoxOpen.17531994809974271603	Bool	
+Dodongos Cavern Bomb Flower Platform Chest	IsTreasureBoxOpen.11582649900854566065	Bool	
+Dodongos Cavern Bomb Bag Chest	IsTreasureBoxOpen.12161709650443144121	Bool	
+Dodongos Cavern End Of Bridge Chest	IsTreasureBoxOpen.7524527082521156886	Bool	
+Jabu Jabus Belly Map Chest	IsTreasureBoxOpen.14933854942830098290	Bool	
+Jabu Jabus Belly Compass Chest	IsTreasureBoxOpen.3510516276638146208	Bool	
+Jabu Jabus Belly Boomerang Chest	IsTreasureBoxOpen.5527401621172639818	Bool	
+Jabu Jabus Belly Pot Island Chest	IsTreasureBoxOpen.3609242017501283521	Bool	
+Forest Temple First Room Chest	IsTreasureBoxOpen.1171460703078800858	Bool	
+Forest Temple First Stalfos Chest	IsTreasureBoxOpen.14776684749746592758	Bool	
+Forest Temple Raised Island Courtyard Chest	IsTreasureBoxOpen.3174893090599461927	Bool	
+Forest Temple Well Chest	IsTreasureBoxOpen.6449977980406424425	Bool	
+Forest Temple Falling Ceiling Room Chest	IsTreasureBoxOpen.15117164073907033527	Bool	
+Forest Temple Eye Switch Chest	IsTreasureBoxOpen.15920957434854338961	Bool	
+Forest Temple Boss Key Chest	IsTreasureBoxOpen.5306318520835485827	Bool	
+Forest Temple Floormaster Chest	IsTreasureBoxOpen.7535137041266964235	Bool	
+Forest Temple Bow Chest	IsTreasureBoxOpen.11082303891540711688	Bool	
+Forest Temple Red Poe Chest	IsTreasureBoxOpen.3433400840978782007	Bool	
+Forest Temple Blue Poe Chest	IsTreasureBoxOpen.6948525240950728236	Bool	
+Forest Temple Basement Chest	IsTreasureBoxOpen.9038700938965170329	Bool	
+Fire Temple Near Boss Chest	IsTreasureBoxOpen.5634724236470386190	Bool	
+Fire Temple Flare Dancer Chest	IsTreasureBoxOpen.8757492004108970488	Bool	
+Fire Temple Boss Key Chest	IsTreasureBoxOpen.14060099092170010696	Bool	
+Fire Temple Big Lava Room Blocked Door Chest	IsTreasureBoxOpen.1705064956286753527	Bool	
+Fire Temple Big Lava Room Lower Open Door Chest	IsTreasureBoxOpen.3949488292768750868	Bool	
+Fire Temple Boulder Maze Lower Chest	IsTreasureBoxOpen.3688520809244472975	Bool	
+Fire Temple Boulder Maze Upper Chest	IsTreasureBoxOpen.9634924691849556346	Bool	
+Fire Temple Boulder Maze Side Room Chest	IsTreasureBoxOpen.12567412825200613393	Bool	
+Fire Temple Boulder Maze Shortcut Chest	IsTreasureBoxOpen.16785682308850448108	Bool	
+Fire Temple Scarecrow Chest	IsTreasureBoxOpen.862385681502746018	Bool	
+Fire Temple Scarecrow Ledge Left Chest	IsTreasureBoxOpen.15073195886628236505	Bool	
+Fire Temple Scarecrow Ledge Right Chest	IsTreasureBoxOpen.17001858340376096722	Bool	
+Fire Temple Map Chest	IsTreasureBoxOpen.16713240760352215634	Bool	
+Fire Temple Compass Chest	IsTreasureBoxOpen.12945617941305968586	Bool	
+Fire Temple Highest Goron Chest	IsTreasureBoxOpen.10521366928524045067	Bool	
+Fire Temple Megaton Hammer Chest	IsTreasureBoxOpen.12083259659219538030	Bool	
+Water Temple Map Chest	IsTreasureBoxOpen.16384925224245172970	Bool	
+Water Temple Compass Chest	IsTreasureBoxOpen.16490222392193949581	Bool	
+Water Temple Like Like Chest	IsTreasureBoxOpen.16424266294822218796	Bool	
+Water Temple Torches Chest	IsTreasureBoxOpen.18099019250896853049	Bool	
+Water Temple Dragon Chest	IsTreasureBoxOpen.2503861086004941173	Bool	
+Water Temple Central Bow Target Chest	IsTreasureBoxOpen.3693930347660122883	Bool	
+Water Temple Central Pillar Chest	IsTreasureBoxOpen.11682974908842171598	Bool	
+Water Temple Boss Key Chest	IsTreasureBoxOpen.10378828369334876242	Bool	
+Water Temple Longshot Chest	IsTreasureBoxOpen.18059711820131847165	Bool	
+Spirit Temple Silver Gauntlets Chest	IsTreasureBoxOpen.2490063409521505179	Bool	
+Spirit Temple Mirror Shield Chest	IsTreasureBoxOpen.10012167258643363548	Bool	
+Spirit Temple Child Bridge Chest	IsTreasureBoxOpen.5309180490719879013	Bool	
+Spirit Temple Child Early Torches Chest	IsTreasureBoxOpen.5703423643219134246	Bool	
+Spirit Temple Compass Chest	IsTreasureBoxOpen.15633505270333176438	Bool	
+Spirit Temple Early Adult Right Chest	IsTreasureBoxOpen.4277978357934400600	Bool	
+Spirit Temple First Mirror Left Chest	IsTreasureBoxOpen.12909857529499414969	Bool	
+Spirit Temple Map Chest	IsTreasureBoxOpen.13852283723126411131	Bool	
+Spirit Temple Child Climb North Chest	IsTreasureBoxOpen.1501288453962537671	Bool	
+Spirit Temple Sun Block Room Chest	IsTreasureBoxOpen.17407066694905911064	Bool	
+Spirit Temple Statue Room Hand Chest	IsTreasureBoxOpen.2203243501006528435	Bool	
+Spirit Temple Near Four Armos Chest	IsTreasureBoxOpen.12042193296697281461	Bool	
+Spirit Temple Hallway Right Invisible Chest	IsTreasureBoxOpen.9143177002861777924	Bool	
+Spirit Temple Hallway Left Invisible Chest	IsTreasureBoxOpen.14040210993541550542	Bool	
+Spirit Temple Boss Key Chest	IsTreasureBoxOpen.16272168033146555902	Bool	
+Spirit Temple Topmost Chest	IsTreasureBoxOpen.13828480906010430010	Bool	
+Shadow Temple Map Chest	IsTreasureBoxOpen.13528903653876646082	Bool	
+Shadow Temple Hover Boots Chest	IsTreasureBoxOpen.14535080241831873137	Bool	
+Shadow Temple Compass Chest	IsTreasureBoxOpen.1733372171176975157	Bool	
+Shadow Temple Early Silver Rupee Chest	IsTreasureBoxOpen.1111717451118505545	Bool	
+Shadow Temple Invisible Blades Visible Chest	IsTreasureBoxOpen.10344372963276519235	Bool	
+Shadow Temple Invisible Blades Invisible Chest	IsTreasureBoxOpen.3718790579351798247	Bool	
+Shadow Temple Falling Spikes Lower Chest	IsTreasureBoxOpen.8858270325665149688	Bool	
+Shadow Temple Falling Spikes Upper Chest	IsTreasureBoxOpen.5781953901224064730	Bool	
+Shadow Temple Wind Hint Chest	IsTreasureBoxOpen.12345747231768877602	Bool	
+Shadow Temple After Wind Enemy Chest	IsTreasureBoxOpen.5681107746948738726	Bool	
+Shadow Temple After Wind Hidden Chest	IsTreasureBoxOpen.169081039115821925	Bool	
+Shadow Temple Spike Walls Left Chest	IsTreasureBoxOpen.9852624243105848451	Bool	
+Shadow Temple Boss Key Chest	IsTreasureBoxOpen.9221365632831348137	Bool	
+Shadow Temple Invisible Floormaster Chest	IsTreasureBoxOpen.17902550525792072472	Bool	
+Bottom of the Well Front Left Fake Wall Chest	IsTreasureBoxOpen.8975637636514249074	Bool	
+Bottom of the Well Front Center Bombable Chest	IsTreasureBoxOpen.5429815628949128345	Bool	
+Bottom of the Well Right Bottom Fake Wall Chest	IsTreasureBoxOpen.8397646530660039355	Bool	
+Bottom of the Well Compass Chest	IsTreasureBoxOpen.14911602953212243797	Bool	
+Bottom of the Well Center Skulltula Chest	IsTreasureBoxOpen.631709185320708287	Bool	
+Bottom of the Well Back Left Bombable Chest	IsTreasureBoxOpen.10905582354954996284	Bool	
+Bottom of the Well Lens of Truth Chest	IsTreasureBoxOpen.16654774376625985726	Bool	
+Bottom of the Well Invisible Chest	IsTreasureBoxOpen.11718708984125260282	Bool	
+Bottom of the Well Before Dead Hand Chest	IsTreasureBoxOpen.6064359710907908886	Bool	
+Bottom of the Well Underwater Front Chest	IsTreasureBoxOpen.12988877782812797760	Bool	
+Bottom of the Well Map Chest	IsTreasureBoxOpen.9466613428674883506	Bool	
+Bottom of the Well Fire Keese Chest	IsTreasureBoxOpen.874970148260328653	Bool	
+Ice Cavern Map Chest	IsTreasureBoxOpen.11498802739257120175	Bool	
+Ice Cavern Compass Chest	IsTreasureBoxOpen.13542013937093159888	Bool	
+Ice Cavern Iron Boots Chest	IsTreasureBoxOpen.6859289214373847284	Bool	
+Ice Cavern Block Ledge Chest	IsTreasureBoxOpen.4128092231168513176	Bool	
+Gerudo Training Ground Lobby Left Chest	IsTreasureBoxOpen.11182647876438515984	Bool	
+Gerudo Training Ground Lobby Right Chest	IsTreasureBoxOpen.2436665354602612279	Bool	
+Gerudo Training Ground Stalfos Chest	IsTreasureBoxOpen.13501407288943710656	Bool	
+Gerudo Training Ground Beamos Chest	IsTreasureBoxOpen.4709724720801091788	Bool	
+Gerudo Training Ground Hidden Ceiling Chest	IsTreasureBoxOpen.4320448574091221496	Bool	
+Gerudo Training Ground Maze Path First Chest	IsTreasureBoxOpen.10696620323243142689	Bool	
+Gerudo Training Ground Maze Path Second Chest	IsTreasureBoxOpen.8186301369655588602	Bool	
+Gerudo Training Ground Maze Path Third Chest	IsTreasureBoxOpen.10743352138513225188	Bool	
+Gerudo Training Ground Maze Path Final Chest	IsTreasureBoxOpen.1941083939696166170	Bool	
+Gerudo Training Ground Maze Right Central Chest	IsTreasureBoxOpen.196331300747102419	Bool	
+Gerudo Training Ground Maze Right Side Chest	IsTreasureBoxOpen.11683433230229591151	Bool	
+Gerudo Training Ground Underwater Silver Rupee Chest	IsTreasureBoxOpen.3717705376223508790	Bool	
+Gerudo Training Ground Hammer Room Clear Chest	IsTreasureBoxOpen.4961588221597286817	Bool	
+Gerudo Training Ground Hammer Room Switch Chest	IsTreasureBoxOpen.4372363658229299619	Bool	
+Gerudo Training Ground Eye Statue Chest	IsTreasureBoxOpen.11563468890171962383	Bool	
+Gerudo Training Ground Near Scarecrow Chest	IsTreasureBoxOpen.9911316961118170383	Bool	
+Gerudo Training Ground Before Heavy Block Chest	IsTreasureBoxOpen.4519534997122863169	Bool	
+Gerudo Training Ground Heavy Block First Chest	IsTreasureBoxOpen.6897789835137994741	Bool	
+Gerudo Training Ground Heavy Block Second Chest	IsTreasureBoxOpen.11754783663699171680	Bool	
+Gerudo Training Ground Heavy Block Third Chest	IsTreasureBoxOpen.5329807728555596183	Bool	
+Gerudo Training Ground Heavy Block Cracked Wall Chest	IsTreasureBoxOpen.3750231902048775592	Bool	
+Gerudo Training Ground Freestanding Key	IsTreasureBoxOpen.1883068192328530224	Bool	
+Ganon's Castle Tower Boss Key Chest	IsTreasureBoxOpen.17092385671602176550	Bool	
+Ganon's Castle Forest Trial Chest	IsTreasureBoxOpen.16913531450403950487	Bool	
+Ganon's Castle Water Trial Right Chest	IsTreasureBoxOpen.14404733996390762670	Bool	
+Ganon's Castle Shadow Trial Front Chest	IsTreasureBoxOpen.18277713685010400796	Bool	
+Ganon's Castle Shadow Trial Golden Gauntlets Chest	IsTreasureBoxOpen.17657623307936361670	Bool	
+Ganon's Castle Spirit Trial Crystal Switch Chest	IsTreasureBoxOpen.7899179288432849355	Bool	
+Ganon's Castle Light Trial First Left Chest	IsTreasureBoxOpen.1029712040059298120	Bool	
+Ganon's Castle Light Trial Third Left Chest	IsTreasureBoxOpen.7461796063704896255	Bool	
+Ganon's Castle Light Trial Second Right Chest	IsTreasureBoxOpen.14046623154429024571	Bool	
+Ganon's Castle Light Trial Invisible Enemies Chest	IsTreasureBoxOpen.14962432460641118089	Bool	
+Ganon's Castle Light Trial Lullaby Chest	IsTreasureBoxOpen.4733634471038136588	Bool	
+Ganon's Castle Light Trial Triforce Room Invisible Chest	IsTreasureBoxOpen.15320975652699461295	Bool	
+	IsTreasureBoxOpen.566103236844767323	Bool	
+	IsTreasureBoxOpen.2854211238375368215	Bool	
+	IsTreasureBoxOpen.3522439980243161940	Bool	
+	IsTreasureBoxOpen.4529748032854378492	Bool	
+	IsTreasureBoxOpen.7234638808238324101	Bool	
+	IsTreasureBoxOpen.7346745174625046398	Bool	
+	IsTreasureBoxOpen.7458365564915336038	Bool	
+	IsTreasureBoxOpen.7589985979641292928	Bool	
+	IsTreasureBoxOpen.9947351236862205040	Bool	
+	IsTreasureBoxOpen.15858708076894317041	Bool	
+Deku Tree GS Basement Back Room	17501688996789643983	Bool64bitKey	
+Deku Tree GS Basement Gate	18075358844331090388	Bool64bitKey	
+Deku Tree GS Basement Vines	16101480770659370603	Bool64bitKey	
+Deku Tree GS Compass Room	13609975487234437568	Bool64bitKey	
+Dodongos Cavern GS Vines Above Stairs	8470399761714006011	Bool64bitKey	
+Dodongos Cavern GS Scarecrow	960362013021648957	Bool64bitKey	
+Dodongos Cavern GS Alcove Above Stairs	4565265801822094851	Bool64bitKey	
+Dodongos Cavern GS Back Room	13690401647626643497	Bool64bitKey	
+Dodongos Cavern GS Side Room Near Lower Lizalfos	1171854281537584829	Bool64bitKey	
+Jabu Jabus Belly GS Lobby Basement Lower	13852835165271311030	Bool64bitKey	
+Jabu Jabus Belly GS Lobby Basement Upper	11283202900158580106	Bool64bitKey	
+Jabu Jabus Belly GS Near Boss	15983944335296207002	Bool64bitKey	
+Jabu Jabus Belly GS Water Switch Room	11513774157335944149	Bool64bitKey	
+Forest Temple GS Raised Island Courtyard	2014780391754316762	Bool64bitKey	
+Forest Temple GS First Room	11081821111317815057	Bool64bitKey	
+Forest Temple GS Level Island Courtyard	10970805784153267902	Bool64bitKey	
+Forest Temple GS Lobby	17612196129225973969	Bool64bitKey	
+Forest Temple GS Basement	3072474196008424241	Bool64bitKey	
+Fire Temple GS Song of Time Room	6789992996625105554	Bool64bitKey	
+Fire Temple GS Boss Key Loop	14706322686481615109	Bool64bitKey	
+Fire Temple GS Boulder Maze	12751796212121957464	Bool64bitKey	
+Fire Temple GS Scarecrow Top	9172014785497046138	Bool64bitKey	
+Fire Temple GS Scarecrow Climb	5556173334779815044	Bool64bitKey	
+Water Temple GS Behind Gate	16157272130665282352	Bool64bitKey	
+Water Temple GS Falling Platform Room	4399424945134189769	Bool64bitKey	
+Water Temple GS Central Pillar	11571778270592589517	Bool64bitKey	
+Water Temple GS Near Boss Key Chest	186694424287048567	Bool64bitKey	
+Water Temple GS River	15506432733081566465	Bool64bitKey	
+Spirit Temple GS Hall After Sun Block Room	10127391959410674946	Bool64bitKey	
+Spirit Temple GS Boulder Room	8120267919866495114	Bool64bitKey	
+Spirit Temple GS Lobby	5086449036385341804	Bool64bitKey	
+Spirit Temple GS Sun on Floor Room	12959656942046734931	Bool64bitKey	
+Spirit Temple GS Metal Fence	10530233152473742636	Bool64bitKey	
+Shadow Temple GS Single Giant Pot	15564367841356014861	Bool64bitKey	
+Shadow Temple GS Falling Spikes Room	15148554628675590606	Bool64bitKey	
+Shadow Temple GS Triple Giant Pot	10270336409167849808	Bool64bitKey	
+Shadow Temple GS Like Like Room	16933078188088206331	Bool64bitKey	
+Shadow Temple GS Near Ship	8823884712433934372	Bool64bitKey	
+Bottom of the Well GS Like Like Cage	3889761319471426870	Bool64bitKey	
+Bottom of the Well GS East Inner Room	12165938013608963606	Bool64bitKey	
+Bottom of the Well GS West Inner Room	7460556442932201772	Bool64bitKey	
+Ice Cavern GS Push Block Room	14822647495538506998	Bool64bitKey	
+Ice Cavern GS Spinning Scythe Room	7165255787572043804	Bool64bitKey	
+Ice Cavern GS Heart Piece Room	1612219105489330028	Bool64bitKey	
+KF GS Bean Patch	9623998892552467148	Bool64bitKey	
+KF GS Know It All House	17067594426901953848	Bool64bitKey	
+KF GS House of Twins	7116603238806634901	Bool64bitKey	
+LW GS Bean Patch Near Bridge	9333354743976439033	Bool64bitKey	
+LW GS Bean Patch Near Theater	17796658857969527112	Bool64bitKey	
+LW GS Above Theater	4335656213162247230	Bool64bitKey	
+SFM GS	14473218207379268379	Bool64bitKey	
+HF GS Cow Grotto	9047381233010434881	Bool64bitKey	
+HF GS Stone Bridge Tree Grotto	12007978132755687032	Bool64bitKey	
+LH GS Bean Patch	7014193622407727514	Bool64bitKey	
+LH GS Small Island	8655370827943125875	Bool64bitKey	
+LH GS Lab Wall	13944703896577680014	Bool64bitKey	
+LH GS Lab Crate	7388645484070660331	Bool64bitKey	
+LH GS Tree	789492162651991711	Bool64bitKey	
+GV GS Bean Patch	8326970197618554626	Bool64bitKey	
+GV GS Small Bridge	15265071047503310220	Bool64bitKey	
+GV GS Pillar	11535915511003753934	Bool64bitKey	
+GV GS Behind Tent	13584527502619061465	Bool64bitKey	
+GF GS Archery Range	13037049463363052038	Bool64bitKey	
+GF GS Top Floor	9362225887419425752	Bool64bitKey	
+Wasteland GS	14910672274965350769	Bool64bitKey	
+Colossus GS Bean Patch	234735562946824289	Bool64bitKey	
+Colossus GS Hill	11160993739666517210	Bool64bitKey	
+Colossus GS Tree	15057756765324812936	Bool64bitKey	
+HC OGC GS	5626064870824758772	Bool64bitKey	
+HC GS Storms Grotto	9162653017526462607	Bool64bitKey	
+HC GS in Tree	2504273934093629549	Bool64bitKey	
+Market GS Guard House	8942465719711548237	Bool64bitKey	
+Kak GS House Under Construction	14107117960174262321	Bool64bitKey	
+Kak GS Skulltula House	15314554401574296838	Bool64bitKey	
+Kak GS Guards House	11629189455828560791	Bool64bitKey	
+Kak GS Tree	7677963516305772491	Bool64bitKey	
+Kak GS Watchtower	15118290503807073158	Bool64bitKey	
+Kak GS Above Impas House	3310819903461047792	Bool64bitKey	
+Graveyard GS Wall	229475726653285413	Bool64bitKey	
+Graveyard GS Bean Patch	16798263777516949500	Bool64bitKey	
+DMC GS Bean Patch	6397182598322965076	Bool64bitKey	
+DMC GS Crate	18219295034534354574	Bool64bitKey	
+DMT GS Bean Patch	17425319789138387506	Bool64bitKey	
+DMT GS Near Kak	351345377871782696	Bool64bitKey	
+DMT GS Above Dodongos Cavern	17669199296215821346	Bool64bitKey	
+DMT GS Falling Rocks Path	832677387023638406	Bool64bitKey	
+GC GS Center Platform	18139423190738716302	Bool64bitKey	
+GC GS Boulder Maze	569390966671955163	Bool64bitKey	
+ZR GS Ladder	8695975724114049706	Bool64bitKey	
+ZR GS Tree	12370559827741970774	Bool64bitKey	
+ZR GS Above Bridge	9450239379321634455	Bool64bitKey	
+ZR GS Near Raised Grottos	10917372215719266172	Bool64bitKey	
+ZD GS Frozen Waterfall	9600417828645642589	Bool64bitKey	
+ZF GS Above The Log	7152962033963346563	Bool64bitKey	
+ZF GS Hidden Cave	9537398183107003742	Bool64bitKey	
+ZF GS Tree	17355397719442343054	Bool64bitKey	
+LLR GS Back Wall	2177746409373494991	Bool64bitKey	
+LLR GS Rain Shed	2730878115209290675	Bool64bitKey	
+LLR GS House Window	15889002414176907668	Bool64bitKey	
+LLR GS Tree	341792603838029977	Bool64bitKey	
+LH Sun	4598657944866228526	Bool64bitKey	
+LH Freestanding PoH	13469300937852836203	Bool64bitKey	
+GV Waterfall Freestanding PoH	16129198288828948135	Bool64bitKey	
+Colossus Freestanding PoH	10592092054086534681	Bool64bitKey	
+Kak Impas House Freestanding PoH	17926402522258180222	Bool64bitKey	
+Kak Windmill Freestanding PoH	13389209437182306002	Bool64bitKey	
+Graveyard Freestanding PoH	2157466067026784951	Bool64bitKey	
+DMT Freestanding PoH	715147239509454487	Bool64bitKey	
+DMC Wall Freestanding PoH	10331043360028932045	Bool64bitKey	
+DMC Volcano Freestanding PoH	744856631664786545	Bool64bitKey	
+ZR Near Open Grotto Freestanding PoH	11455676800795329345	Bool64bitKey	
+ZR Near Domain Freestanding PoH	4189391771527808272	Bool64bitKey	
+ZF Iceberg Freestanding PoH	12406896586250888098	Bool64bitKey	
+ZF Bottom Freestanding PoH	8030885465575590602	Bool64bitKey	
+LLR Freestanding PoH	9814903750835309225	Bool64bitKey	
+Deku Tree Queen Gohma Heart Container	17948245526767051747	Bool64bitKey	
+Dodongos Cavern King Dodongo Heart Container	5936534468710061389	Bool64bitKey	
+Jabu Jabus Belly Barinade Heart Container	17608884438514432711	Bool64bitKey	
+Forest Temple Phantom Ganon Heart Container	18379569660496940670	Bool64bitKey	
+Fire Temple Volvagia Heart Container	9478330070473364248	Bool64bitKey	
+Water Temple Morpha Heart Container	14426685265732353862	Bool64bitKey	
+Spirit Temple Twinrova Heart Container	4720088048159616469	Bool64bitKey	
+Shadow Temple Bongo Bongo Heart Container	17599164808183510748	Bool64bitKey	
+Kak 10 Gold Skulltula Reward	KakarikoVillage_GatheringTokenGold_GetReward10	Bool	
+Kak 20 Gold Skulltula Reward	KakarikoVillage_GatheringTokenGold_GetReward20	Bool	
+Kak 30 Gold Skulltula Reward	KakarikoVillage_GatheringTokenGold_GetReward30	Bool	
+Kak 40 Gold Skulltula Reward	KakarikoVillage_GatheringTokenGold_GetReward40	Bool	
+Kak 50 Gold Skulltula Reward	KakarikoVillage_GatheringTokenGold_GetReward50	Bool	
+Kak 100 Gold Skulltula Reward	Step_GatheringTokenGold	Enum	Complete
+Queen Gohma	Step_Get_StoneOfForest	Enum	Complete
+King Dodongo	Step_Get_StoneOfFire	Enum	Complete
+Barinade	Step_Get_StoneOfWater	Enum	Complete
+Phantom Ganon	Step_SageOfForest	Enum	Complete
+Volvagia	Step_SageOfFire	Enum	Complete
+Morpha	Step_SageOfWater	Enum	Complete
+Twinrova	Step_SageOfSpirit	Enum	Complete
+Bongo Bongo	Step_SageOfShadow	Enum	Complete
+Gift from Rauru	Step_SageOfLight	Enum	Complete
+KF Links House Cow	Kaepora_Once_11142894434822030727	Bool	
+HF Cow Grotto Cow	Kaepora_Once_1795271317212409607	Bool	
+LLR Stables Left Cow	Kaepora_Once_2139721051512122393	Bool	
+LLR Stables Right Cow	Kaepora_Once_5665703420335364217	Bool	
+Kak Impas House Cow	Kaepora_Once_3581309213670406493	Bool	
+DMT Cow Grotto Cow	Kaepora_Once_6253945510651149508	Bool	
+GV Cow	Kaepora_Once_9796879244811108931	Bool	
+GF Cow	Kaepora_Once_11341244778524449886	Bool	
+HC Great Fairy Reward	Kaepora_Once_17092499491519760480	Bool	
+DMT Great Fairy Din's Fire	Kaepora_Once_1296690888128037896	Bool	
+DMC Great Fairy Reward	Kaepora_Once_10770210177522013561	Bool	
+OGC Great Fairy Reward	Kaepora_Once_7991928718338188220	Bool	
+ZF Great Fairy Reward	Kaepora_Once_12123246368653185977	Bool	
+Colossus Great Fairy Reward	Kaepora_Once_7931427287617294825	Bool	
+Shadow Temple Freestanding Key	12562389953863361839	Bool64bitKey	
+Bottom of the Well Freestanding Key	17649154319341333603	Bool64bitKey	
+LH Underwater Item	474136620438465634	Bool64bitKey	
+GC Rolling Goron as Child	HaveTalked.Npc_Goron_006_Child	Bool	
+HC Malon Egg	HaveTalked_Special.Goto_HyruleCastle_Goto_HyruleCastle_AfterMalonAppear_Event38	Bool	
+LW Gift From Saria	HavePlayedEvent.Dm_Kokiri_0155	Bool	
+LH Child Fishing	MiniGame_Fishing_GetHeartPiece	Bool	
+LH Adult Fishing	MiniGame_Fishing_GetGoldScale	Bool	
+LH Lab Dive	Npc_Hylia_045_DivingChallenge_IsOncedTouchtheBottom_Child	Bool	
+LH Lab Dive	Npc_Hylia_045_DivingChallenge_IsOncedTouchtheBottom_Adult	Bool	
+LW Ocarina Memory Game	Minigame_SkullKidSession_IsGetHeartPiece	Bool	
+LW Target in Woods	LostWood_HitTargetOfDekuScrub_FirstClear	Bool	
+ZD Diving Minigame	MiniGame_Diving_Cleared	Bool	
+ZR Frogs in the Rain	MiniGame_FrogTenors_StormSong	Bool	
+ZR Frogs Ocarina Game	MiniGame_FrogTenors_SongClear	Bool	
+Market Shooting Gallery	MiniGame_HitTarget_HrlCity_Get_BulletBag	Bool	
+KF Shop Item 1	Shop_SoldNum.Npc_Kokiri_001_Shop_Child_ShortStock.6	Int	
+KF Shop Item 1	Shop_SoldNum.Npc_Kokiri_001_Shop_Child.6	Int	
+KF Shop Item 1	Shop_SoldNum.Npc_Kokiri_001_Shop_Adult.6	Int	
+KF Shop Item 2	Shop_SoldNum.Npc_Kokiri_001_Shop_Child_ShortStock.2	Int	
+KF Shop Item 2	Shop_SoldNum.Npc_Kokiri_001_Shop_Child.2	Int	
+KF Shop Item 2	Shop_SoldNum.Npc_Kokiri_001_Shop_Adult.2	Int	
+KF Shop Item 3	Shop_SoldNum.Npc_Kokiri_001_Shop_Child_ShortStock.3	Int	
+KF Shop Item 3	Shop_SoldNum.Npc_Kokiri_001_Shop_Child.3	Int	
+KF Shop Item 3	Shop_SoldNum.Npc_Kokiri_001_Shop_Adult.3	Int	
+KF Shop Item 4	Shop_SoldNum.Npc_Kokiri_001_Shop_Child_ShortStock.7	Int	
+KF Shop Item 4	Shop_SoldNum.Npc_Kokiri_001_Shop_Child.7	Int	
+KF Shop Item 4	Shop_SoldNum.Npc_Kokiri_001_Shop_Adult.7	Int	
+KF Shop Item 5	Shop_SoldNum.Npc_Kokiri_001_Shop_Child_ShortStock.4	Int	
+KF Shop Item 5	Shop_SoldNum.Npc_Kokiri_001_Shop_Child.4	Int	
+KF Shop Item 5	Shop_SoldNum.Npc_Kokiri_001_Shop_Adult.4	Int	
+KF Shop Item 6	Shop_SoldNum.Npc_Kokiri_001_Shop_Child_ShortStock.1	Int	
+KF Shop Item 6	Shop_SoldNum.Npc_Kokiri_001_Shop_Child.1	Int	
+KF Shop Item 6	Shop_SoldNum.Npc_Kokiri_001_Shop_Adult.1	Int	
+KF Shop Item 7	Shop_SoldNum.Npc_Kokiri_001_Shop_Child_ShortStock.5	Int	
+KF Shop Item 7	Shop_SoldNum.Npc_Kokiri_001_Shop_Child.5	Int	
+KF Shop Item 7	Shop_SoldNum.Npc_Kokiri_001_Shop_Adult.5	Int	
+KF Shop Item 8	Shop_SoldNum.Npc_Kokiri_001_Shop_Child_ShortStock.0	Int	
+KF Shop Item 8	Shop_SoldNum.Npc_Kokiri_001_Shop_Child.0	Int	
+KF Shop Item 8	Shop_SoldNum.Npc_Kokiri_001_Shop_Adult.0	Int	
+Market Bazaar Item 1	Shop_SoldNum.Npc_Hylia_018_Shop_Child.6	Int	
+Market Bazaar Item 2	Shop_SoldNum.Npc_Hylia_018_Shop_Child.4	Int	
+Market Bazaar Item 3	Shop_SoldNum.Npc_Hylia_018_Shop_Child.5	Int	
+Market Bazaar Item 4	Shop_SoldNum.Npc_Hylia_018_Shop_Child.0	Int	
+Market Bazaar Item 5	Shop_SoldNum.Npc_Hylia_018_Shop_Child.3	Int	
+Market Bazaar Item 6	Shop_SoldNum.Npc_Hylia_018_Shop_Child.1	Int	
+Market Bazaar Item 7	Shop_SoldNum.Npc_Hylia_018_Shop_Child.7	Int	
+Market Bazaar Item 8	Shop_SoldNum.Npc_Hylia_018_Shop_Child.2	Int	
+Market Potion Shop Item 1	Shop_SoldNum.Npc_Hylia_020_Shop_Child.1	Int	
+Market Potion Shop Item 2	Shop_SoldNum.Npc_Hylia_020_Shop_Child.4	Int	
+Market Potion Shop Item 3	Shop_SoldNum.Npc_Hylia_020_Shop_Child.0	Int	
+Market Potion Shop Item 4	Shop_SoldNum.Npc_Hylia_020_Shop_Child.3	Int	
+Market Potion Shop Item 5	Shop_SoldNum.Npc_Hylia_020_Shop_Child.2	Int	
+Market Potion Shop Item 6	Shop_SoldNum.Npc_Hylia_020_Shop_Child.6	Int	
+Market Potion Shop Item 7	Shop_SoldNum.Npc_Hylia_020_Shop_Child.5	Int	
+Market Potion Shop Item 8	Shop_SoldNum.Npc_Hylia_020_Shop_Child.7	Int	
+Market Bombchu Shop Item 1	Shop_SoldNum.Npc_Hylia_021_Shop_Child.4	Int	
+Market Bombchu Shop Item 2	Shop_SoldNum.Npc_Hylia_021_Shop_Child.0	Int	
+Market Bombchu Shop Item 3	Shop_SoldNum.Npc_Hylia_021_Shop_Child.1	Int	
+Market Bombchu Shop Item 4	Shop_SoldNum.Npc_Hylia_021_Shop_Child.2	Int	
+Market Bombchu Shop Item 5	Shop_SoldNum.Npc_Hylia_021_Shop_Child.6	Int	
+Market Bombchu Shop Item 6	Shop_SoldNum.Npc_Hylia_021_Shop_Child.3	Int	
+Market Bombchu Shop Item 7	Shop_SoldNum.Npc_Hylia_021_Shop_Child.5	Int	
+Market Bombchu Shop Item 8	Shop_SoldNum.Npc_Hylia_021_Shop_Child.7	Int	
+Kak Bazaar Item 1	Shop_SoldNum.Npc_Hylia_018_Shop_Adult.6	Int	
+Kak Bazaar Item 2	Shop_SoldNum.Npc_Hylia_018_Shop_Adult.4	Int	
+Kak Bazaar Item 3	Shop_SoldNum.Npc_Hylia_018_Shop_Adult.5	Int	
+Kak Bazaar Item 4	Shop_SoldNum.Npc_Hylia_018_Shop_Adult.0	Int	
+Kak Bazaar Item 5	Shop_SoldNum.Npc_Hylia_018_Shop_Adult.3	Int	
+Kak Bazaar Item 6	Shop_SoldNum.Npc_Hylia_018_Shop_Adult.1	Int	
+Kak Bazaar Item 7	Shop_SoldNum.Npc_Hylia_018_Shop_Adult.7	Int	
+Kak Bazaar Item 8	Shop_SoldNum.Npc_Hylia_018_Shop_Adult.2	Int	
+Kak Potion Shop Item 1	Shop_SoldNum.Npc_Hylia_020_Shop_Adult.1	Int	
+Kak Potion Shop Item 2	Shop_SoldNum.Npc_Hylia_020_Shop_Adult.4	Int	
+Kak Potion Shop Item 3	Shop_SoldNum.Npc_Hylia_020_Shop_Adult.0	Int	
+Kak Potion Shop Item 4	Shop_SoldNum.Npc_Hylia_020_Shop_Adult.3	Int	
+Kak Potion Shop Item 5	Shop_SoldNum.Npc_Hylia_020_Shop_Adult.2	Int	
+Kak Potion Shop Item 6	Shop_SoldNum.Npc_Hylia_020_Shop_Adult.6	Int	
+Kak Potion Shop Item 7	Shop_SoldNum.Npc_Hylia_020_Shop_Adult.5	Int	
+Kak Potion Shop Item 8	Shop_SoldNum.Npc_Hylia_020_Shop_Adult.7	Int	
+GC Shop Item 1	Shop_SoldNum.Npc_Goron_011_Shop_Child.4	Int	
+GC Shop Item 1	Shop_SoldNum.Npc_Goron_011_Shop_Adult.4	Int	
+GC Shop Item 2	Shop_SoldNum.Npc_Goron_011_Shop_Child.5	Int	
+GC Shop Item 2	Shop_SoldNum.Npc_Goron_011_Shop_Adult.5	Int	
+GC Shop Item 3	Shop_SoldNum.Npc_Goron_011_Shop_Child.6	Int	
+GC Shop Item 3	Shop_SoldNum.Npc_Goron_011_Shop_Adult.6	Int	
+GC Shop Item 4	Shop_SoldNum.Npc_Goron_011_Shop_Child.7	Int	
+GC Shop Item 4	Shop_SoldNum.Npc_Goron_011_Shop_Adult.7	Int	
+GC Shop Item 5	Shop_SoldNum.Npc_Goron_011_Shop_Child.3	Int	
+GC Shop Item 5	Shop_SoldNum.Npc_Goron_011_Shop_Adult.3	Int	
+GC Shop Item 6	Shop_SoldNum.Npc_Goron_011_Shop_Child.0	Int	
+GC Shop Item 6	Shop_SoldNum.Npc_Goron_011_Shop_Adult.0	Int	
+GC Shop Item 7	Shop_SoldNum.Npc_Goron_011_Shop_Child.1	Int	
+GC Shop Item 7	Shop_SoldNum.Npc_Goron_011_Shop_Adult.1	Int	
+GC Shop Item 8	Shop_SoldNum.Npc_Goron_011_Shop_Child.2	Int	
+GC Shop Item 8	Shop_SoldNum.Npc_Goron_011_Shop_Adult.2	Int	
+ZD Shop Item 1	Shop_SoldNum.Npc_Zora_011_Shop_Child.3	Int	
+ZD Shop Item 1	Shop_SoldNum.Npc_Zora_011_Shop_Adult.3	Int	
+ZD Shop Item 2	Shop_SoldNum.Npc_Zora_011_Shop_Child.4	Int	
+ZD Shop Item 2	Shop_SoldNum.Npc_Zora_011_Shop_Adult.4	Int	
+ZD Shop Item 3	Shop_SoldNum.Npc_Zora_011_Shop_Child.1	Int	
+ZD Shop Item 3	Shop_SoldNum.Npc_Zora_011_Shop_Adult.1	Int	
+ZD Shop Item 4	Shop_SoldNum.Npc_Zora_011_Shop_Child.5	Int	
+ZD Shop Item 4	Shop_SoldNum.Npc_Zora_011_Shop_Adult.5	Int	
+ZD Shop Item 5	Shop_SoldNum.Npc_Zora_011_Shop_Child.2	Int	
+ZD Shop Item 5	Shop_SoldNum.Npc_Zora_011_Shop_Adult.2	Int	
+ZD Shop Item 6	Shop_SoldNum.Npc_Zora_011_Shop_Child.7	Int	
+ZD Shop Item 6	Shop_SoldNum.Npc_Zora_011_Shop_Adult.7	Int	
+ZD Shop Item 7	Shop_SoldNum.Npc_Zora_011_Shop_Child.6	Int	
+ZD Shop Item 7	Shop_SoldNum.Npc_Zora_011_Shop_Adult.6	Int	
+ZD Shop Item 8	Shop_SoldNum.Npc_Zora_011_Shop_Child.0	Int	
+ZD Shop Item 8	Shop_SoldNum.Npc_Zora_011_Shop_Adult.0	Int	
+Song from Impa	HavePlayedEvent.Dm_MelodyGet_Zelda	Bool	
+Song from Malon	HavePlayedEvent.Dm_MelodyGet_Epona	Bool	
+Song from Saria	HavePlayedEvent.Dm_MelodyGet_Saria	Bool	
+Song from Royal Family's Tomb	HavePlayedEvent.Dm_MelodyGet_Sun_03	Bool	
+Song from Ocarina of Time	HavePlayedEvent.Dm_MelodyGet_Time	Bool	
+Song from Windmill	HavePlayedEvent.Dm_MelodyGet_Storm	Bool	
+Sheik in Forest	HavePlayedEvent.Dm_MelodyGet_Forest	Bool	
+Sheik in Crater	HavePlayedEvent.Dm_MelodyGet_Fire	Bool	
+Sheik in Ice Cavern	HavePlayedEvent.Dm_MelodyGet_Water	Bool	
+Sheik at Colossus	HavePlayedEvent.Dm_MelodyGet_Spilit	Bool	
+Sheik in Kakariko	HavePlayedEvent.Dm_MelodyGet_Shadow	Bool	
+Sheik at Temple	HavePlayedEvent.Dm_MelodyGet_Shine	Bool	
+ZD King Zora Thawed	SageOfWater_KingZora_adult_Talk_Event198	Bool	
+LW Skull Kid	Npc_SkullKid_Child_IsGetHeartPiece	Bool	
+LW Deku Theater Skull Mask	LostWood_ScrubForestStage_SkullMaskEventLaunched	Bool	
+LW Deku Theater Mask of Truth	LostWood_ScrubForestStage_TrueMaskEventLaunched	Bool	
+Market Lost Dog	SubEvent_FindRichard_GetHeartPiece	Bool	
+Kak Shooting Gallery Reward	MiniGame_HitTarget_Kakariko_Get_Quiver	Bool	
+Kak Anju as Child	Npc_Hylia_049_Child_IsCompleted	Bool	
+LLR Talons Chickens	IsClear_Minigame_FindOutCucco	Bool	
+Kak Man on Roof	Npc_Hylia_001_IsGetHeartPiece	Bool	
+DMT Trade Claim Check	Kaepora_Once_14299450766367161284	Bool	
+GF Freed All Carpenters	HavePlayedEvent.Dm_Gerudo_0025	Bool	
+HF Ocarina of Time Item	HavePlayedEvent.Dm_MelodyGet_Time	Bool	
+Market ToT Light Arrow Cutscene	HavePlayedEvent.Dm_TimeTemple_0130	Bool	
+HC Zeldas Letter	HavePlayedEvent.Dm_HrlCastle_0050	Bool	
+GC Darunias Joy	HavePlayedEvent.Dm_Goron_0030	Bool	
+LW Deku Scrub Near Bridge	LostWood_Enemy_Scrub_Business_DekuStickPouch_01	Bool	
+LW Deku Scrub Grotto Front	Lostwood_Enemy_Scrub_Business_DekuNutsPouch_01	Bool	
+HF Deku Scrub Grotto	HyruleField_Enemy_Scrub_Business_HeartPiece_01	Bool	
+DMC Deku Scrub	DeathMountain_Enemy_Scrub_Business_HeartPiece_01	Bool	
+GF HBA 1000 Points	MiniGame_HorsebackArchery_GotaHeart	Bool	
+GF HBA 1500 Points	MiniGame_HorseBackArchery_Get_Quiver	Bool	
+Graveyard Dampe Gravedigging Tour	GraveYard_DiggingHoleTour_Drop_HeartPiece	Bool	
+GC Rolling Goron as Adult	SageOfFire_Step02_DoorOpen	Bool	
+Market 10 Big Poes	GhostShop_CouponNum	Int	500
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	StartSubEvent
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	WaitEggHatch
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	EggHatched
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step01
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step01_01
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step02
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step03
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step03_01
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step03_02
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step03_03
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step04
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step05
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step05_01
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step06
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step06_01
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step06_02
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step06_03
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step07
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step08
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step08_01
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step09
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step09_01
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step10
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Step11
+Kak Anju as Adult	Step_SubEvent_GetSwordBigGoron	Enum	Complete
+Market Bombchu Bowling First Prize	MiniGame_BombchuBowling_ClearSecondTime	Bool	
+Market Bombchu Bowling Second Prize	MiniGame_BombchuBowling_ClearThirdTime	Bool	

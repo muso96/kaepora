@@ -1,0 +1,125 @@
+value	type	when	item	from	per
+PouchData.Weapon_Sword_Kokiri.StockNum	Int	1	Kokiri Sword		
+PouchData.Weapon_Sword_Master.StockNum	Int	1	Master Sword		
+PouchData.Weapon_Sword_Giant.StockNum	Int	1	Giant's Knife		
+PouchData.Weapon_Sword_Biggoron.StockNum	Int	1	Biggoron's Sword		
+PouchData.Weapon_Shield_Deku.StockNum	Int	1	Deku Shield		
+PouchData.Weapon_Shield_Deku.StockNum	Int	1	Buy Deku Shield		
+PouchData.Weapon_Shield_Hylian.StockNum	Int	1	Hylian Shield		
+PouchData.Weapon_Shield_Hylian.StockNum	Int	1	Buy Hylian Shield		
+PouchData.Weapon_Shield_Mirror.StockNum	Int	1	Mirror Shield		
+PouchData.Armor_Adult_Goron.StockNum	Int	1	Goron Tunic		
+PouchData.Armor_Adult_Goron.StockNum	Int	1	Buy Goron Tunic		
+PouchData.Armor_Adult_Zora.StockNum	Int	1	Zora Tunic		
+PouchData.Armor_Adult_Zora.StockNum	Int	1	Buy Zora Tunic		
+PouchData.Armor_Adult_HeavyBoot.StockNum	Int	1	Iron Boots		
+PouchData.Armor_Adult_HoverBoot.StockNum	Int	1	Hover Boots		
+PouchData.Weapon_Range_Bow.StockNum	Int	1	Progressive Bow		
+PouchData.Weapon_Range_SlingShot.StockNum	Int	1	Progressive Slingshot		
+PouchData.Item_Hookshot.StockNum	Int	1	Progressive Hookshot		
+PouchData.Item_Longshot.StockNum	Int	1	Progressive Hookshot		
+PouchData.Item_Ocarina_Fairy.StockNum	Int	1	Progressive Ocarina		
+PouchData.Item_Ocarina_Time.StockNum	Int	1	Progressive Ocarina		
+PouchData.Item_Scale_Silver.StockNum	Int	1	Progressive Scale		
+PouchData.Item_Scale_Gold.StockNum	Int	1	Progressive Scale		
+PouchData.Item_Boomerang.StockNum	Int	1	Boomerang		
+PouchData.Armor_GlassTruth.StockNum	Int	1	Lens of Truth		
+PouchData.Item_Hammer.StockNum	Int	1	Megaton Hammer		
+PouchData.Item_Arrow_Fire.StockNum	Int	1	Fire Arrows		
+PouchData.Item_Arrow_Ice.StockNum	Int	1	Ice Arrows		
+PouchData.Item_Arrow_Light.StockNum	Int	1	Light Arrows		
+PouchData.Item_DinFire.StockNum	Int	1	Din's Fire		
+PouchData.Item_FaroreWind.StockNum	Int	1	Farore's Wind		
+PouchData.Item_NayruLove.StockNum	Int	1	Nayru's Love		
+PouchData.Item_AgonyStone.StockNum	Int	1	Stone of Agony		
+PouchData.Item_Token_Gerudo.StockNum	Int	1	Gerudo Membership Card		
+PouchData.Item_FairyBless_DefenseDouble.StockNum	Int	1	Double Defense		
+PouchData.Item_WeirdEgg.StockNum	Int	1	Weird Egg		
+PouchData.Item_AlarmCucco.StockNum	Int	1	Weird Egg		
+PouchData.Item_ZeldaLetter.StockNum	Int	1	Zelda's Letter		
+PouchData.Armor_Child_Mask_Keaton.StockNum	Int	1	Keaton Mask		
+PouchData.Armor_Child_Mask_Skull.StockNum	Int	1	Skull Mask		
+PouchData.Armor_Child_Mask_Spooky.StockNum	Int	1	Spooky Mask		
+PouchData.Armor_Child_Mask_Bunny.StockNum	Int	1	Bunny Hood		
+PouchData.Armor_Child_Mask_Truth.StockNum	Int	1	Mask of Truth		
+PouchData.Armor_Child_Mask_Goron.StockNum	Int	1	Goron Mask		
+PouchData.Armor_Child_Mask_Zora.StockNum	Int	1	Zora Mask		
+PouchData.Armor_Child_Mask_Gerudo.StockNum	Int	1	Gerudo Mask		
+PouchData.Item_PocketEgg.StockNum	Int	1	Pocket Egg		
+PouchData.Item_PocketCucco.StockNum	Int	1	Pocket Egg		
+PouchData.Item_CojiroCucco.StockNum	Int	1	Cojiro		
+PouchData.Item_OddMushroom.StockNum	Int	1	Odd Mushroom		
+PouchData.Item_OddPowder.StockNum	Int	1	Odd Potion		
+PouchData.Item_PoacherSaw.StockNum	Int	1	Poacher's Saw		
+PouchData.Item_BrokenSword.StockNum	Int	1	Broken Goron's Sword		
+PouchData.Item_Prescription.StockNum	Int	1	Prescription		
+PouchData.Item_EyeballFrog.StockNum	Int	1	Eyeball Frog		
+PouchData.Item_EyeDrop.StockNum	Int	1	World's Finest Eyedrops		
+PouchData.Item_ClaimCheck.StockNum	Int	1	Claim Check		
+PouchData.Item_Stone_Forest.StockNum	Int	1	Kokiri's Emerald		
+PouchData.Item_Stone_Fire.StockNum	Int	1	Goron's Ruby		
+PouchData.Item_Stone_Water.StockNum	Int	1	Zora's Sapphire		
+PouchData.Item_Medal_Forest.StockNum	Int	1	Forest Medallion		
+PouchData.Item_Medal_Fire.StockNum	Int	1	Fire Medallion		
+PouchData.Item_Medal_Water.StockNum	Int	1	Water Medallion		
+PouchData.Item_Medal_Spirit.StockNum	Int	1	Spirit Medallion		
+PouchData.Item_Medal_Shadow.StockNum	Int	1	Shadow Medallion		
+PouchData.Item_Medal_Light.StockNum	Int	1	Light Medallion		
+PouchData.BottleA.StockNum	Int	1	Empty Bottle		
+PlayerStatus.AssignableItem.BottleInfo.BottleA.BottleItem	Enum	Letter	Bottle with Ruto's Letter		
+PlayerStatus.AssignableItem.BottleInfo.BottleA.BottleItem	Enum	BigPoe	Bottle with Big Poe		
+PouchData.BottleB.StockNum	Int	1	Empty Bottle		
+PlayerStatus.AssignableItem.BottleInfo.BottleB.BottleItem	Enum	Letter	Bottle with Ruto's Letter		
+PlayerStatus.AssignableItem.BottleInfo.BottleB.BottleItem	Enum	BigPoe	Bottle with Big Poe		
+PouchData.BottleC.StockNum	Int	1	Empty Bottle		
+PlayerStatus.AssignableItem.BottleInfo.BottleC.BottleItem	Enum	Letter	Bottle with Ruto's Letter		
+PlayerStatus.AssignableItem.BottleInfo.BottleC.BottleItem	Enum	BigPoe	Bottle with Big Poe		
+PouchData.BottleD.StockNum	Int	1	Empty Bottle		
+PlayerStatus.AssignableItem.BottleInfo.BottleD.BottleItem	Enum	Letter	Bottle with Ruto's Letter		
+PlayerStatus.AssignableItem.BottleInfo.BottleD.BottleItem	Enum	BigPoe	Bottle with Big Poe		
+PouchData.BottleE.StockNum	Int	1	Empty Bottle		
+PlayerStatus.AssignableItem.BottleInfo.BottleE.BottleItem	Enum	Letter	Bottle with Ruto's Letter		
+PlayerStatus.AssignableItem.BottleInfo.BottleE.BottleItem	Enum	BigPoe	Bottle with Big Poe		
+PouchContentMaxNum.Bomb	Int	1	Progressive Bomb Bag		
+IsGet.Item_Bombchu	Bool	true	Bombchus (5)		
+IsGet.Item_DekuStick	Bool	true	Deku Stick (1)		
+IsGet.Item_DekuNut	Bool	true	Deku Nuts (5)		
+IsGet.Item_MagicBean	Bool	true	Magic Bean Pack		
+PlayerStatus.MPMax	Int	240	Progressive Magic Meter		
+PlayerStatus.MPMax	Int	480	Progressive Magic Meter		
+PouchContentMaxNum.Rupee	Int	500	Progressive Wallet		
+PouchContentMaxNum.Rupee	Int	1000	Progressive Wallet		
+PlayerStatus.LiftGrade	Enum	Low	Goron's Bracelet		
+PlayerStatus.LiftGrade	Enum	Middle	Goron's Bracelet		
+PlayerStatus.LiftGrade	Enum	Middle	Silver Gauntlets		
+PlayerStatus.LiftGrade	Enum	High	Goron's Bracelet		
+PlayerStatus.LiftGrade	Enum	High	Silver Gauntlets		
+PlayerStatus.LiftGrade	Enum	High	Golden Gauntlets		
+IsGet.Item_Melody_ZeldaLullaby	Bool	true	Zelda's Lullaby		
+IsGet.Item_Melody_EponaSong	Bool	true	Epona's Song		
+IsGet.Item_Melody_SariaSong	Bool	true	Saria's Song		
+IsGet.Item_Melody_SunSong	Bool	true	Sun's Song		
+IsGet.Item_Melody_TimeSong	Bool	true	Song of Time		
+IsGet.Item_Melody_StormSong	Bool	true	Song of Storms		
+IsGet.Item_Melody_ForestMinuet	Bool	true	Minuet of Forest		
+IsGet.Item_Melody_FireBolero	Bool	true	Bolero of Fire		
+IsGet.Item_Melody_WaterSerenade	Bool	true	Serenade of Water		
+IsGet.Item_Melody_SpiritRequiem	Bool	true	Requiem of Spirit		
+IsGet.Item_Melody_ShadowNocturne	Bool	true	Nocturne of Shadow		
+IsGet.Item_Melody_LightPrelude	Bool	true	Prelude of Light		
+PouchData.Item_Token_Gold.StockNum	Int	1	Gold Skulltula Token	0	1
+PlayerStatus.MaxLife	Int	16	Heart Container	12	4
+DungeonInfo.ForestTemple.SmallKeyTotalNum	Int	1	Forest Temple Small Key	0	1
+DungeonInfo.FireTemple.SmallKeyTotalNum	Int	1	Fire Temple Small Key	0	1
+DungeonInfo.WaterTemple.SmallKeyTotalNum	Int	1	Water Temple Small Key	0	1
+DungeonInfo.SpiritTemple.SmallKeyTotalNum	Int	1	Spirit Temple Small Key	0	1
+DungeonInfo.ShadowTemple.SmallKeyTotalNum	Int	1	Shadow Temple Small Key	0	1
+DungeonInfo.BottomOfTheWell.SmallKeyTotalNum	Int	1	Bottom of the Well Small Key	0	1
+DungeonInfo.GerudoTrainingGround.SmallKeyTotalNum	Int	1	Training Ground Small Key	0	1
+DungeonInfo.InsideGanonCastle.SmallKeyTotalNum	Int	1	Ganon's Castle Small Key	0	1
+DungeonInfo.ForestTemple.IsGetBossKey	Bool	true	Forest Temple Boss Key		
+DungeonInfo.FireTemple.IsGetBossKey	Bool	true	Fire Temple Boss Key		
+DungeonInfo.WaterTemple.IsGetBossKey	Bool	true	Water Temple Boss Key		
+DungeonInfo.SpiritTemple.IsGetBossKey	Bool	true	Spirit Temple Boss Key		
+DungeonInfo.ShadowTemple.IsGetBossKey	Bool	true	Shadow Temple Boss Key		
+DungeonInfo.InsideGanonCastle.IsGetBossKey	Bool	true	Ganon's Castle Boss Key		

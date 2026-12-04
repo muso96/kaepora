@@ -1,0 +1,10 @@
+location	value	type	when
+KF Shop	HaveTalked.Npc_Kokiri_001_Shop_Child	Bool	
+Market Bazaar	HaveTalked.Npc_Hylia_018_Shop_Child	Bool	
+Market Bazaar	Market_NandemoShop_FirstTalk	Bool	
+Market Potion Shop	HaveTalked.Npc_Hylia_020_Shop_Child	Bool	
+Market Bombchu Shop	HaveTalked.Npc_Hylia_021_Shop_Child	Bool	
+Market Bombchu Shop	Market_BombchuShop_FirstTalk	Bool	
+Kak Bazaar	KakarikoVillage_NandemoShop_FirstTalk	Bool	
+GC Shop	HaveTalked.Npc_Goron_011_Shop_Child	Bool	
+ZD Shop	HaveTalked.Npc_Zora_011_Shop_Child	Bool	

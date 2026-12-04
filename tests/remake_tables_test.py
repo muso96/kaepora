@@ -427,6 +427,64 @@ class RemakeTablesTest(unittest.TestCase):
                 missing.append((entry, user, effect_set))
         self.assertEqual(missing, [])
 
+    def test_the_done_flags_are_every_place_flag_the_game_data_list_holds(self):
+        # A chest records its opening in the Bool IsTreasureBoxOpen.<hash>, and a Gold Skulltula or a loose item its
+        # taking under its own hash among the Bool64bitKey values (measured in a running game).
+        data = self.game.game_data_list(self.game.read(patch_test.GAME_DATA_LIST))["Data"]
+        bools = {entry["Hash"][1] for entry in data["Bool"]}
+        keys = {entry["Hash"][1] for entry in data["Bool64bitKey"]}
+        expected = []
+        for row in read_tsv("chests.tsv"):
+            name = f"IsTreasureBoxOpen.{row['hash']}"
+            if row["hash"] and patch_test.murmur3(name) in bools:
+                expected.append((row["location"], name, "Bool"))
+        for table in ("skulltulas.tsv", "loose_items.tsv"):
+            for row in read_tsv(table):
+                if row["hash"] and int(row["hash"]) in keys:
+                    expected.append((row["location"], row["hash"], "Bool64bitKey"))
+        rows = read_tsv("done_flags.tsv")
+        self.assertEqual([(row["location"], row["value"], row["type"]) for row in rows[:len(expected)]],
+                         list(dict.fromkeys(expected)))
+
+    def test_every_done_flag_of_a_gift_or_reward_is_in_the_game_data_list_and_names_a_place(self):
+        # The House of Skulltula writes a flag for each of its first five rewards, and its sixth completes its quest.
+        # The scene that hands over a boss's reward, or Rauru's, completes its quest, as the tracker's boss cells read.
+        data = self.game.game_data_list(self.game.read(patch_test.GAME_DATA_LIST))["Data"]
+        places = {row["location"] for table in ("gifts.tsv", "rewards.tsv", "shops.tsv", "songs.tsv")
+                  for row in read_tsv(table)}
+        wrong = []
+        for row in read_tsv("done_flags.tsv"):
+            # A cow's or a Great Fairy's claim, Kaepora_Once_ and a number, is a value of the mod's own.
+            if (row["type"] in ("Bool64bitKey",) or row["value"].startswith("IsTreasureBoxOpen.")
+                    or row["value"].startswith("Kaepora_Once_")):
+                continue
+            entry = next((e for e in data.get(row["type"], []) if e["Hash"][1] == patch_test.murmur3(row["value"])),
+                         None)
+            if (row["location"] not in places or entry is None
+                    or row["type"] == "Enum" and row["when"] not in entry["RawValues"]):
+                wrong.append((row["location"], row["value"], row["type"], row["when"]))
+        self.assertEqual(wrong, [])
+
+    def test_every_step_the_logic_reads_is_a_choice_of_a_quest_in_the_game_data_list(self):
+        data = self.game.game_data_list(self.game.read(patch_test.GAME_DATA_LIST))["Data"]
+        missing = []
+        for row in read_tsv("progress_flags.tsv"):
+            entry = next((e for e in data.get(row["type"], []) if e["Hash"][1] == patch_test.murmur3(row["value"])),
+                         None)
+            if entry is None or row["type"] == "Enum" and row["when"] not in entry["RawValues"]:
+                missing.append((row["event"], row["value"], row["type"], row["when"]))
+        self.assertEqual(missing, [])
+
+    def test_every_value_the_logic_reads_is_in_the_game_data_list_with_its_type(self):
+        data = self.game.game_data_list(self.game.read(patch_test.GAME_DATA_LIST))["Data"]
+        missing = []
+        for row in read_tsv("logic_items.tsv"):
+            entry = next((e for e in data.get(row["type"], []) if e["Hash"][1] == patch_test.murmur3(row["value"])),
+                         None)
+            if entry is None or row["type"] == "Enum" and row["when"] not in entry["RawValues"]:
+                missing.append((row["value"], row["type"], row["when"]))
+        self.assertEqual(missing, [])
+
 
 if __name__ == "__main__":
     GAME, PATCH = sys.argv[1:3]

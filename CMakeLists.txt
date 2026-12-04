@@ -80,6 +80,7 @@ set_source_files_properties(shipwright/soh/src/code/z_inventory.c PROPERTIES COM
     $<IF:$<C_COMPILER_ID:Clang,AppleClang>,-Wno-incompatible-pointer-types-discards-qualifiers,-Wno-discarded-qualifiers>)
 # GCC and Clang take #embed in C++20 as an extension and warn at each use.
 set_source_files_properties(generator/remake.cpp patcher/colors.cpp patcher/mod.cpp kaepora/tracker.cpp
+                            kaepora/logic_items.cpp kaepora/done_checks.cpp
                             shipwright/soh/soh/Enhancements/Lang/Lang.cpp
     PROPERTIES COMPILE_OPTIONS $<IF:$<CXX_COMPILER_ID:Clang,AppleClang>,-Wno-c23-extensions,-Wno-c++26-extensions>)
 target_link_libraries(kaepora-generator PUBLIC nlohmann_json::nlohmann_json spdlog::spdlog)
@@ -185,7 +186,8 @@ target_compile_options(kaepora-pictures PRIVATE ${WARNINGS})
 # The window. Qt is found quietly, so everything else still builds where Qt is missing.
 find_package(Qt6 QUIET COMPONENTS Widgets Network OPTIONAL_COMPONENTS Test)
 if(Qt6_FOUND)
-    add_library(kaepora-game-values STATIC kaepora/game_values.cpp kaepora/game_watch.cpp kaepora/tracker.cpp)
+    add_library(kaepora-game-values STATIC kaepora/game_values.cpp kaepora/game_watch.cpp kaepora/tracker.cpp
+                                           kaepora/logic_items.cpp kaepora/done_checks.cpp)
     set_target_properties(kaepora-game-values PROPERTIES AUTOMOC ON)
     target_include_directories(kaepora-game-values PUBLIC kaepora)
     target_link_libraries(kaepora-game-values PUBLIC Qt6::Network PRIVATE kaepora-patch-files)
@@ -528,6 +530,18 @@ if(Qt6Test_FOUND)
         add_test(NAME game_values_${TEST} COMMAND kaepora-game-values-test ${TEST})
         set_tests_properties(game_values_${TEST} PROPERTIES ENVIRONMENT QT_FORCE_STDERR_LOGGING=1)
     endforeach()
+
+    add_executable(kaepora-done-checks-test tests/done_checks_test.cpp)
+    set_target_properties(kaepora-done-checks-test PROPERTIES AUTOMOC ON)
+    target_link_libraries(kaepora-done-checks-test PRIVATE kaepora-game-values kaepora-patch-files Qt6::Test)
+    target_compile_options(kaepora-done-checks-test PRIVATE ${WARNINGS})
+    add_test(NAME done-checks COMMAND kaepora-done-checks-test)
+
+    add_executable(kaepora-logic-items-test tests/logic_items_test.cpp)
+    set_target_properties(kaepora-logic-items-test PROPERTIES AUTOMOC ON)
+    target_link_libraries(kaepora-logic-items-test PRIVATE kaepora-game-values kaepora-patch-files Qt6::Test)
+    target_compile_options(kaepora-logic-items-test PRIVATE ${WARNINGS})
+    add_test(NAME logic-items COMMAND kaepora-logic-items-test)
 
     add_executable(kaepora-tracker-test tests/tracker_test.cpp)
     set_target_properties(kaepora-tracker-test PROPERTIES AUTOMOC ON)
