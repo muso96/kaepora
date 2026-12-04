@@ -121,7 +121,7 @@ private:
     }
 
     static int Width(ValueType type) {
-        return type == Bool ? 1 : type == String64 ? 64 : 4;
+        return type == Bool || type == Bool64bitKey ? 1 : type == String64 ? 64 : 4;
     }
 
     void onItsThread(const std::function<void()>& call) {
@@ -157,7 +157,7 @@ private:
     }
 
     static void write(char* bytes, const FakeValue& value) {
-        if (value.type == Bool) {
+        if (value.type == Bool || value.type == Bool64bitKey) {
             *bytes = char(value.value);
         } else if (value.type == String64) {
             *std::ranges::copy(value.text, bytes).out = 0;
@@ -171,7 +171,7 @@ private:
         for (const quint64 program : programs) {
             place(QByteArray::fromHex("010000005c70c4039070c403"), program);
         }
-        QByteArray manager(0x8 + 0x60 * 17, 0);
+        QByteArray manager(0xC78, 0);
         for (const Table& table : Tables) {
             std::vector<const FakeValue*> held;
             for (const FakeValue& value : values) {
@@ -200,6 +200,28 @@ private:
             qToLittleEndian(place(pairs), head + 0x18);
             qToLittleEndian(quint32(MapCapacity), head + 0x24);
         }
+        // The places' flags, sorted by hash: each entry the hash, then a state whose fifth byte is the flag, as
+        // measured.
+        std::vector<const FakeValue*> places;
+        for (const FakeValue& value : values) {
+            if (value.type == Bool64bitKey) {
+                places.push_back(&value);
+            }
+        }
+        const auto key = [](const FakeValue* value) { return std::stoull(std::string(value->name)); };
+        std::ranges::sort(places, {}, key);
+        QByteArray entries(16 * places.size(), 0);
+        for (size_t index = 0; index < places.size(); ++index) {
+            qToLittleEndian(quint64(key(places[index])), entries.data() + index * 16);
+            entries[index * 16 + 8] = 0x18;
+            write(entries.data() + index * 16 + 0xC, *places[index]);
+        }
+        const quint64 entriesAt = place(entries);
+        for (size_t index = 0; index < places.size(); ++index) {
+            addresses[places[index]->name] = entriesAt + index * 16 + 0xC;
+        }
+        qToLittleEndian(quint32(places.size()), manager.data() + 0xC58);
+        qToLittleEndian(entriesAt, manager.data() + 0xC60);
         QByteArray pointer(8, 0);
         qToLittleEndian(place(manager), pointer.data());
         const QByteArray slot = pointer;

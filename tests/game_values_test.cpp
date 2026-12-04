@@ -54,6 +54,34 @@ private slots:
         QCOMPARE(GameValues(lichii.port).read(wanted), (std::vector<quint32>{ Murmur3("Title") }));
     }
 
+    // A Gold Skulltula or a loose item records its taking under its placement's 64-bit hash, written in decimal.
+    void readsAPlacesFlagByItsSixtyFourBitHash() {
+        FakeLichii lichii({ { "17501688996789643983", Bool64bitKey, 0 },
+                            { "18075358844331090388", Bool64bitKey, 1 },
+                            { "4598657944866228526", Bool64bitKey, 0 } });
+        lichii.set("4598657944866228526", 1);
+        const std::vector<SavedValue> wanted = { { "17501688996789643983", Bool64bitKey },
+                                                 { "18075358844331090388", Bool64bitKey },
+                                                 { "4598657944866228526", Bool64bitKey } };
+        QCOMPARE(GameValues(lichii.port).read(wanted), (std::vector<quint32>{ 0, 1, 1 }));
+    }
+
+    void saysWhenTheGameHasNoPlaceFlagOfAHash() {
+        FakeLichii lichii({ { "17501688996789643983", Bool64bitKey, 0 } });
+        GameValues game(lichii.port);
+        const std::vector<SavedValue> wanted = { { "42", Bool64bitKey } };
+        QCOMPARE(Failure(game, wanted), "The game holds no value named 42.");
+    }
+
+    void readsAValueTheModMayLeaveOutAsZeroWhereTheGameLacksIt() {
+        FakeLichii lichii({ { "Found", Bool, 1 }, { "17501688996789643983", Bool64bitKey, 1 } });
+        GameValues game(lichii.port);
+        const std::vector<SavedValue> wanted = { { "Kaepora_Once_1", Bool, true },
+                                                 { "Found", Bool },
+                                                 { "42", Bool64bitKey, true } };
+        QCOMPARE(game.read(wanted), std::vector<quint32>({ 0, 1, 0 }));
+    }
+
     void saysTheGameIsStartingUntilItsDataIsThere() {
         FakeLichii lichii({ { "Found", Bool, 1 } });
         GameValues game(lichii.port);

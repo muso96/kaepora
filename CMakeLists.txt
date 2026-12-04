@@ -515,7 +515,9 @@ if(Qt6Test_FOUND)
                           saysTheGameIsStartingUntilItsDataIsThere refusesWhenNothingListens
                           refusesWhenLichiiRunsAnotherProgram refusesWhenTheProgramIsFoundTwice
                           aWatchReportsTheFirstReadAndEachChange aWatchSaysWhyBeforeItsFirstRead
-                          aWatchSaysWhyItLostTheGameAndFindsItAgainAtAnotherAddress)
+                          aWatchSaysWhyItLostTheGameAndFindsItAgainAtAnotherAddress
+                          readsAPlacesFlagByItsSixtyFourBitHash saysWhenTheGameHasNoPlaceFlagOfAHash
+                          readsAValueTheModMayLeaveOutAsZeroWhereTheGameLacksIt)
         add_test(NAME game_values_${TEST} COMMAND kaepora-game-values-test ${TEST})
         set_tests_properties(game_values_${TEST} PROPERTIES ENVIRONMENT QT_FORCE_STDERR_LOGGING=1)
     endforeach()
