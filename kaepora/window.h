@@ -18,6 +18,7 @@ class QLineEdit;
 class QPushButton;
 class QThread;
 class QTreeWidget;
+class ChecksWindow;
 class TrackerWindow;
 enum class QuestGroup;
 
@@ -46,6 +47,7 @@ private:
     void deleteSeed();
     void play();
     void openTracker();
+    void openChecks();
     void refresh(QString select = {});
     void updateButtons();
     QString seedNamedBy(const char* fileName) const;
@@ -61,6 +63,7 @@ private:
     QPointer<ColorsWindow> colorsWindow;
     QThread* readingPictures = nullptr;
     QPointer<TrackerWindow> tracker;
+    QPointer<ChecksWindow> checks;
     SeedSettings newSeedSettings;
 
     QLineEdit* gameFile;
@@ -78,6 +81,7 @@ private:
     QPushButton* deleteButton;
     QPushButton* playButton;
     QPushButton* trackerButton;
+    QPushButton* checksButton;
     QLabel* status;
     QLabel* trackerStatus;
 };

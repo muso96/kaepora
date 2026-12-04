@@ -14,6 +14,7 @@
 #include "seed.h"
 #include "settings_dialog.h"
 #include "tracker_page.h"
+#include "checks_window.h"
 #include "tracker_window.h"
 #include "version.h"
 
@@ -219,6 +220,21 @@ static QuestGroup QuestGroupOf(const SeedSettings& settings) {
                                                                                                   : QuestGroup::Rewards;
 }
 
+// What a seed's shop slots hold, as its spoiler log names them: each location "<shop> Item <number>" of a shop or a
+// bazaar.
+static std::map<std::string, std::string> ShopGoodsOf(const QString& folder) {
+    const nlohmann::json log = nlohmann::json::parse(std::ifstream(Path(folder + "/spoiler.json")));
+    std::map<std::string, std::string> goods;
+    for (const auto& [location, item] : log.at("locations").items()) {
+        const size_t slot = location.rfind(" Item ");
+        if (slot != std::string::npos && item.is_string() &&
+            (location.find("Shop") < slot || location.find("Bazaar") < slot)) {
+            goods.emplace(location, item.get<std::string>());
+        }
+    }
+    return goods;
+}
+
 static bool IsTheGame(const QString& folder, const SeedSettings& settings) {
     try {
         const LoggedSettings made = SettingsOf(folder);
@@ -332,8 +348,10 @@ Window::Window() : library(QStandardPaths::writableLocation(QStandardPaths::Gene
     deleteButton = new QPushButton("Delete");
     playButton = new QPushButton("Play");
     trackerButton = new QPushButton("Tracker");
+    checksButton = new QPushButton("Checks in logic");
     auto* seedButtons = new QVBoxLayout;
-    for (QPushButton* button : { useButton, spoilerButton, codeButton, deleteButton, playButton, trackerButton }) {
+    for (QPushButton* button :
+         { useButton, spoilerButton, codeButton, deleteButton, playButton, trackerButton, checksButton }) {
         seedButtons->addWidget(button);
     }
     seedButtons->addStretch();
@@ -375,6 +393,7 @@ Window::Window() : library(QStandardPaths::writableLocation(QStandardPaths::Gene
     connect(deleteButton, &QPushButton::clicked, this, &Window::deleteSeed);
     connect(playButton, &QPushButton::clicked, this, &Window::play);
     connect(trackerButton, &QPushButton::clicked, this, &Window::openTracker);
+    connect(checksButton, &QPushButton::clicked, this, &Window::openChecks);
     refresh();
 }
 
@@ -394,12 +413,16 @@ Window::~Window() {
         readingPictures->wait();
     }
     delete tracker;
+    delete checks;
 }
 
 // The tracker closes with the window, so Kaepora ends when its window closes.
 void Window::closeEvent(QCloseEvent* event) {
     if (tracker != nullptr) {
         tracker->close();
+    }
+    if (checks != nullptr) {
+        checks->close();
     }
     QWidget::closeEvent(event);
 }
@@ -757,6 +780,29 @@ void Window::openTracker() {
     updateButtons();
 }
 
+// The seed in use's checks in logic, from its settings as its spoiler log holds them. The log's placements stay unread.
+void Window::openChecks() {
+    if (checks != nullptr) {
+        checks->showNormal();
+        checks->raise();
+        checks->activateWindow();
+        return;
+    }
+    SeedSettings settings;
+    std::map<std::string, std::string> shopGoods;
+    try {
+        settings = SettingsOf(QDir(library).filePath(inUse)).settings;
+        shopGoods = ShopGoodsOf(QDir(library).filePath(inUse));
+    } catch (const std::exception& e) {
+        Tell(this, QMessageBox::Critical,
+             "The seed in use's settings cannot be read from its spoiler log.\n\n" + QString::fromUtf8(e.what()));
+        return;
+    }
+    checks = new ChecksWindow(DebugServerPort, inUse.toStdString(), settings, std::move(shopGoods));
+    checks->setAttribute(Qt::WA_DeleteOnClose);
+    checks->show();
+}
+
 // Lists the library and reads which seed the mods folder holds. The selection stays, or moves to the seed given.
 void Window::refresh(QString select) {
     if (select.isEmpty() && seeds->currentItem() != nullptr) {
@@ -822,6 +868,7 @@ void Window::updateButtons() {
                            putting == nullptr);
     colorsButton->setEnabled(putting == nullptr);
     trackerButton->setEnabled(readingPictures == nullptr && !gameFile->text().isEmpty());
+    checksButton->setEnabled(!inUse.isEmpty());
 }
 
 // The seed named by the file of this name in the mods folder's Kaepora folder. Empty when there is none. A folder with
