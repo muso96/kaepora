@@ -55,6 +55,12 @@ static std::vector<std::pair<RandomizerCheck, LogicVal>> scenePlaces;
 // moment it would take an item there.
 static constexpr LogicVal placeEvents[] = { LOGIC_MET_MALON_AT_CASTLE, LOGIC_MET_ADULT_ANJU, LOGIC_MOAT_SCENE };
 
+static std::vector<LogicVal> eventsDoneInPlay;
+
+void SetEventsDoneInPlay(std::vector<LogicVal> events) {
+    eventsDoneInPlay = std::move(events);
+}
+
 // Set while the spoiler log's route is made.
 static bool routeTakesScenes = false;
 
@@ -616,6 +622,9 @@ std::vector<RandomizerCheck> ReachabilitySearch(const std::vector<RandomizerChec
     if (calculatingAvailableChecks) {
         logic->Reset(false);
         logic->CalculatingAvailableChecks = true;
+        for (const LogicVal event : eventsDoneInPlay) {
+            logic->Set(event, true);
+        }
     }
     do {
         gals.InitLoop();

@@ -75,6 +75,10 @@ void ClearProgress();
 // free carpenters leave no rescue to give it.
 bool CardPooledWithoutAPlace();
 
+// The events the game shows done in play, which each search for the checks available sets from its start, as it does
+// what Link holds: a boss beaten or a scene played stays done when what led there is gone.
+void SetEventsDoneInPlay(std::vector<LogicVal> events);
+
 std::vector<const RemakeChest*> SetUpWorld(const std::vector<RemakeChest>& chests, const RemakeShops& shops,
                                            const std::vector<RemakeGift>& gifts,
                                            const std::vector<RemakeSkulltula>& skulltulas,

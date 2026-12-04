@@ -54,6 +54,7 @@ add_library(kaepora-generator OBJECT
     generator/game_state.cpp
     generator/generate.cpp
     generator/hints.cpp
+    generator/in_logic.cpp
     generator/remake.cpp
     generator/seed_code.cpp
     generator/seed_settings.cpp
@@ -89,6 +90,10 @@ target_link_libraries(kaepora-seedgen PRIVATE kaepora-generator)
 # Answers whether a location can be reached in a given world, for the logic tests.
 add_executable(kaepora-reach generator/reach.cpp)
 target_link_libraries(kaepora-reach PRIVATE kaepora-generator)
+
+# Lists the places in logic for the items Link holds, for its tests.
+add_executable(kaepora-in-logic generator/in_logic_main.cpp)
+target_link_libraries(kaepora-in-logic PRIVATE kaepora-generator)
 
 # Designated initializers leave out the members that start empty, which -Wextra would report. clang-cl reads -Wall as
 # -Weverything, and its /W4 is Clang's -Wall -Wextra.
@@ -426,6 +431,8 @@ foreach(TEST IN ITEMS only_shuffled_chests_change plan_lists_each_shuffled_chest
 endforeach()
 add_test(NAME logic COMMAND ${Python3_EXECUTABLE} -I -B ${PROJECT_SOURCE_DIR}/tests/logic_test.py
                             $<TARGET_FILE:kaepora-reach>)
+add_test(NAME in-logic COMMAND ${Python3_EXECUTABLE} -I -B ${PROJECT_SOURCE_DIR}/tests/in_logic_test.py
+                               $<TARGET_FILE:kaepora-in-logic>)
 
 if(Qt6Test_FOUND)
     add_executable(kaepora-window-test tests/window_test.cpp kaepora/color_choices.cpp kaepora/colors_dialog.cpp
